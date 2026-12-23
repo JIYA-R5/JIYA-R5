@@ -84,12 +84,12 @@
     
       <circle cx="250" cy="232" r="121" fill="none"
         stroke="url(#language-gradient-0)" stroke-width="34"
-        stroke-linecap="butt" stroke-dasharray="470.47 289.79"
+        stroke-linecap="butt" stroke-dasharray="470.46 289.81"
         stroke-dashoffset="-4.56" />
       <circle cx="250" cy="232" r="121" fill="none"
         stroke="url(#language-gradient-1)" stroke-width="34"
-        stroke-linecap="butt" stroke-dasharray="166.40 593.87"
-        stroke-dashoffset="-484.16" />
+        stroke-linecap="butt" stroke-dasharray="166.42 593.85"
+        stroke-dashoffset="-484.14" />
       <circle cx="250" cy="232" r="121" fill="none"
         stroke="url(#language-gradient-2)" stroke-width="34"
         stroke-linecap="butt" stroke-dasharray="75.38 684.89"
