@@ -84,27 +84,27 @@
     
       <circle cx="250" cy="232" r="121" fill="none"
         stroke="url(#language-gradient-0)" stroke-width="34"
-        stroke-linecap="butt" stroke-dasharray="470.64 289.63"
+        stroke-linecap="butt" stroke-dasharray="470.18 290.09"
         stroke-dashoffset="-4.56" />
       <circle cx="250" cy="232" r="121" fill="none"
         stroke="url(#language-gradient-1)" stroke-width="34"
-        stroke-linecap="butt" stroke-dasharray="166.20 594.07"
-        stroke-dashoffset="-484.32" />
+        stroke-linecap="butt" stroke-dasharray="166.11 594.15"
+        stroke-dashoffset="-483.86" />
       <circle cx="250" cy="232" r="121" fill="none"
         stroke="url(#language-gradient-2)" stroke-width="34"
-        stroke-linecap="butt" stroke-dasharray="75.40 684.86"
-        stroke-dashoffset="-659.27" />
+        stroke-linecap="butt" stroke-dasharray="75.33 684.93"
+        stroke-dashoffset="-658.72" />
       <circle cx="250" cy="232" r="121" fill="none"
         stroke="url(#language-gradient-3)" stroke-width="34"
-        stroke-linecap="butt" stroke-dasharray="14.51 745.76"
-        stroke-dashoffset="-739.67" />
+        stroke-linecap="butt" stroke-dasharray="15.07 745.19"
+        stroke-dashoffset="-739.08" />
       <circle cx="250" cy="232" r="121" fill="none"
         stroke="url(#language-gradient-4)" stroke-width="34"
         stroke-linecap="butt" stroke-dasharray="2.61 757.65"
         stroke-dashoffset="-755.13" />
       <circle cx="250" cy="232" r="121" fill="none"
         stroke="url(#language-gradient-5)" stroke-width="34"
-        stroke-linecap="butt" stroke-dasharray="2.14 758.12"
+        stroke-linecap="butt" stroke-dasharray="2.14 758.13"
         stroke-dashoffset="-758.01" />
   </g>
   <circle cx="250" cy="232" r="97" fill="url(#center-fill)" stroke="#352544" stroke-width="1.5" />
@@ -118,14 +118,14 @@
       <g class="language-row" style="animation-delay:0ms">
         <circle cx="451" cy="127" r="5" fill="#35d7e8" />
         <text x="466" y="131" class="language-name">Python</text>
-        <text x="715" y="131" class="language-percent" text-anchor="end">63.1%</text>
+        <text x="715" y="131" class="language-percent" text-anchor="end">63.0%</text>
         <rect x="466" y="140" width="226" height="4" rx="2" fill="#26213a" />
-        <rect x="466" y="140" width="142.6" height="4" rx="2" fill="#35d7e8" />
+        <rect x="466" y="140" width="142.5" height="4" rx="2" fill="#35d7e8" />
       </g>
       <g class="language-row" style="animation-delay:90ms">
         <circle cx="451" cy="176" r="5" fill="#7568ff" />
         <text x="466" y="180" class="language-name">TypeScript</text>
-        <text x="715" y="180" class="language-percent" text-anchor="end">23.1%</text>
+        <text x="715" y="180" class="language-percent" text-anchor="end">23.0%</text>
         <rect x="466" y="189" width="226" height="4" rx="2" fill="#26213a" />
         <rect x="466" y="189" width="52.1" height="4" rx="2" fill="#7568ff" />
       </g>
@@ -139,9 +139,9 @@
       <g class="language-row" style="animation-delay:270ms">
         <circle cx="451" cy="274" r="5" fill="#d266ff" />
         <text x="466" y="278" class="language-name">CSS</text>
-        <text x="715" y="278" class="language-percent" text-anchor="end">2.1%</text>
+        <text x="715" y="278" class="language-percent" text-anchor="end">2.2%</text>
         <rect x="466" y="287" width="226" height="4" rx="2" fill="#26213a" />
-        <rect x="466" y="287" width="4.8" height="4" rx="2" fill="#d266ff" />
+        <rect x="466" y="287" width="5.0" height="4" rx="2" fill="#d266ff" />
       </g>
       <g class="language-row" style="animation-delay:360ms">
         <circle cx="451" cy="323" r="5" fill="#ffd34e" />
